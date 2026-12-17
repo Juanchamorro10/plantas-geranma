@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantas Geranma | Plantas de interior y exterior</title>
+<meta name="description" content="Plantas de interior y exterior. Cotiza por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--hoja:#1f4633;--salvia:#dfe8da;--fondo:#f6f9f4;--magnolia:#a8327a;--texto:#1d2a22}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Karla,sans-serif;background:var(--fondo);color:var(--texto)}
+h1,h2,h3{font-family:Gloock,serif;font-weight:400;line-height:1.15;color:var(--hoja)}
+h1{font-size:clamp(2.6rem,7vw,4.6rem)}
+h2{font-size:2.1rem;margin-bottom:24px}
+a{color:var(--magnolia)}
+.ancho{max-width:1000px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:16px;gap:12px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;font-family:Gloock,serif;font-size:1.2rem}
+.marca img{width:48px;border-radius:50%}
+nav a{margin-left:18px;color:var(--hoja);text-decoration:none}
+.portada{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:64px}
+.arco{background:#fff;border:10px solid var(--salvia);border-radius:999px 999px 16px 16px;padding:60px 20px 30px}
+.arco img{display:block;width:100%;border-radius:50%}
+.boton{display:inline-block;background:var(--magnolia);color:#fff;padding:13px 24px;border-radius:40px;text-decoration:none;font-weight:700}
+.portada p{margin:18px 0 26px;max-width:42ch}
+section{padding:56px 0}
+.franja{background:var(--salvia)}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+.foto{height:240px;border-radius:120px 120px 12px 12px;background:var(--salvia);display:grid;place-items:center;font-size:4rem;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+h3{font-size:1.35rem;margin-top:12px}
+ol{padding-left:22px;max-width:50ch}
+footer{background:var(--hoja);color:#fff;padding:48px 0}
+footer h2{color:#fff}
+footer a{color:#fff}
+@media(max-width:700px){.portada{grid-template-columns:1fr}.arco{max-width:300px}nav a{margin:0 14px 0 0}}
+</style>
+</head>
+<body>
+<header class="ancho">
+  <div class="marca"><img src="logo.png" alt="">Plantas Geranma</div>
+  <nav><a href="#plantas">Plantas</a><a href="#pedir">Cómo pedir</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+<div class="ancho portada">
+  <div>
+    <h1>Dale vida a tu hogar</h1>
+    <p>Plantas de interior y exterior. Cuéntanos qué espacio quieres llenar y te enviamos una cotización.</p>
+    <a class="boton" href="https://wa.me/56994404629?text=Hola,%20quiero%20cotizar%20plantas">Cotizar por WhatsApp</a>
+  </div>
+  <div class="arco"><img src="logo.png" alt="Logo de Plantas Geranma: una magnolia"></div>
+</div>
+<section id="plantas">
+  <div class="ancho">
+    <h2>Nuestras plantas</h2>
+    <div class="lista">
+      <!-- Cambia el emoji por: <img src="monstera.jpg" alt="Monstera"> -->
+      <article><div class="foto">🪴</div><h3>Interior</h3><p>Para living, dormitorio u oficina.</p><a href="https://wa.me/56994404629?text=Quiero%20cotizar%20plantas%20de%20interior">Cotizar interior</a></article>
+      <article><div class="foto">🌿</div><h3>Exterior</h3><p>Para patio, terraza y jardín.</p><a href="https://wa.me/56994404629?text=Quiero%20cotizar%20plantas%20de%20exterior">Cotizar exterior</a></article>
+    </div>
+  </div>
+</section>
+<section id="pedir" class="franja">
+  <div class="ancho">
+    <h2>Cómo pedir</h2>
+    <ol>
+      <li>Escríbenos por WhatsApp o correo.</li>
+      <li>Dinos qué planta buscas o dónde la vas a poner.</li>
+      <li>Recibe tu cotización y coordinamos la entrega.</li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer id="contacto">
+  <div class="ancho">
+    <h2>Contacto</h2>
+    <p>WhatsApp: <a href="https://wa.me/56994404629">+56 9 9440 4629</a></p>
+    <p>Correo: <a href="mailto:Plantas.geranma@gmail.com">Plantas.geranma@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/plantas.geranma">@plantas.geranma</a></p>
+  </div>
+</footer>
+</body>
+</html>
